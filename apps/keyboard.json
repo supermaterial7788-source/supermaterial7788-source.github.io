@@ -1,0 +1,22 @@
+{
+ "code": 12,
+ "name": "1.8.2",
+ "apk": "keyboard-1.8.2.apk",
+ "size": 8040547,
+ "sha256": "808769a70aa3c55e23d3d28cd1e4cbbf5034fcd3a683f8e091df738331503e73",
+ "min": 23,
+ "en": [
+  "New 3D emoji and 24 ready stickers",
+  "Check for updates and install them from the app",
+  "Back up to Google Drive or to a file on the phone",
+  "A new 3D style for the keys",
+  "The light while you speak follows your voice"
+ ],
+ "bn": [
+  "নতুন 3D ইমোজি আর ২৪টা তৈরি স্টিকার",
+  "অ্যাপ থেকেই আপডেট খোঁজা ও বসানো যায়",
+  "Google Drive-এ বা ফোনের ফাইলে ব্যাকআপ",
+  "বাটনের নতুন 3D স্টাইল",
+  "কথা বললে গলার সাথে আলো কমে-বাড়ে"
+ ]
+}
