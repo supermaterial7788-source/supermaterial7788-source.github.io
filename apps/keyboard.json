@@ -1,22 +1,28 @@
 {
- "code": 12,
- "name": "1.8.2",
- "apk": "keyboard-1.8.2.apk",
+ "code": 13,
+ "name": "1.9",
+ "apk": "keyboard-1.9.apk",
  "size": 8040547,
- "sha256": "808769a70aa3c55e23d3d28cd1e4cbbf5034fcd3a683f8e091df738331503e73",
+ "sha256": "8a0ee4c9160da5b6b9de7c118102d0af4b27191eb8d5dedb502250f1b13adc9d",
  "min": 23,
  "en": [
-  "New 3D emoji and 24 ready stickers",
-  "Check for updates and install them from the app",
-  "Back up to Google Drive or to a file on the phone",
-  "A new 3D style for the keys",
-  "The light while you speak follows your voice"
+  "Emoji you use most now scroll smoothly",
+  "The microphone sound plays once, right away",
+  "Typing a key stops voice typing; 6 quiet seconds stop it too",
+  "Bangla: tap ক্ then a letter for joined letters (ম্য, ক্ষ)",
+  "Delete the space after a corrected word to get your own word back",
+  "Softer light while you speak, rising from the bottom",
+  "The emoji button stays while words are suggested",
+  "Your settings stay as they are after updates"
  ],
  "bn": [
-  "নতুন 3D ইমোজি আর ২৪টা তৈরি স্টিকার",
-  "অ্যাপ থেকেই আপডেট খোঁজা ও বসানো যায়",
-  "Google Drive-এ বা ফোনের ফাইলে ব্যাকআপ",
-  "বাটনের নতুন 3D স্টাইল",
-  "কথা বললে গলার সাথে আলো কমে-বাড়ে"
+  "বেশি ব্যবহার করা ইমোজিতে ঠিকমতো স্ক্রল হয়",
+  "মাইকের শব্দ একবারই, সাথে সাথে বাজে",
+  "কথা বলার মধ্যে কিবোর্ডে লিখলে ভয়েস বন্ধ হয়; ৬ সেকেন্ড চুপ থাকলেও বন্ধ",
+  "বাংলা: অক্ষরের পর ক্ চেপে আরেক অক্ষর দিলে যুক্তাক্ষর (ম্য, ক্ষ)",
+  "কিবোর্ড শব্দ বদলালে স্পেস কাটলেই নিজের শব্দ ফিরে আসে",
+  "কথা বলার সময় আলো নরম, একদম নিচ থেকে ওঠে",
+  "শব্দ দেখানোর সময়ও ইমোজি বাটন থাকে",
+  "আপডেটের পরও আপনার সেটিংস যেমন ছিল তেমনই থাকে"
  ]
 }
