@@ -1,28 +1,32 @@
 {
- "code": 13,
- "name": "1.9",
- "apk": "keyboard-1.9.apk",
- "size": 8040547,
- "sha256": "8a0ee4c9160da5b6b9de7c118102d0af4b27191eb8d5dedb502250f1b13adc9d",
+ "code": 17,
+ "name": "2.3",
+ "apk": "keyboard-2.3.apk",
+ "size": 8048739,
+ "sha256": "4c95cd6c3f4b16c9134a5fd39750e287b7d8124691d94408318c101b21b0ca79",
  "min": 23,
  "en": [
-  "Emoji you use most now scroll smoothly",
-  "The microphone sound plays once, right away",
-  "Typing a key stops voice typing; 6 quiet seconds stop it too",
-  "Bangla: tap ক্ then a letter for joined letters (ম্য, ক্ষ)",
-  "Delete the space after a corrected word to get your own word back",
-  "Softer light while you speak, rising from the bottom",
-  "The emoji button stays while words are suggested",
-  "Your settings stay as they are after updates"
+  "New name: GlassBoard",
+  "Bangla keyboard laid out like Gboard, smaller and neater",
+  "Smarter Banglish: real English words stay English, small slips are fixed, it learns your choices",
+  "Next word suggestions in Banglish and Bangla too",
+  "Hold inside the translate box to paste",
+  "Light or dark follows your phone; Theme in the three dots menu",
+  "The keyboard takes the colour of the app you write in",
+  "Comma and dot keys can be chosen in Settings",
+  "Your settings are never reset by an update",
+  "An anonymous 'opened' signal once a day counts users; nothing you type is sent"
  ],
  "bn": [
-  "বেশি ব্যবহার করা ইমোজিতে ঠিকমতো স্ক্রল হয়",
-  "মাইকের শব্দ একবারই, সাথে সাথে বাজে",
-  "কথা বলার মধ্যে কিবোর্ডে লিখলে ভয়েস বন্ধ হয়; ৬ সেকেন্ড চুপ থাকলেও বন্ধ",
-  "বাংলা: অক্ষরের পর ক্ চেপে আরেক অক্ষর দিলে যুক্তাক্ষর (ম্য, ক্ষ)",
-  "কিবোর্ড শব্দ বদলালে স্পেস কাটলেই নিজের শব্দ ফিরে আসে",
-  "কথা বলার সময় আলো নরম, একদম নিচ থেকে ওঠে",
-  "শব্দ দেখানোর সময়ও ইমোজি বাটন থাকে",
-  "আপডেটের পরও আপনার সেটিংস যেমন ছিল তেমনই থাকে"
+  "নতুন নাম: GlassBoard",
+  "বাংলা কিবোর্ড Gboard-এর মতো, ছোট আর গোছানো",
+  "বাংলিশ আরও বুদ্ধিমান: আসল ইংলিশ শব্দ ইংলিশেই থাকে, ছোট ভুল ঠিক হয়, আপনার বাছাই মনে রাখে",
+  "বাংলিশ আর বাংলাতেও পরের শব্দের পরামর্শ",
+  "অনুবাদ বক্সে চেপে ধরলে পেস্ট",
+  "লাইট বা ডার্ক ফোনের মতো; তিন ডটে থিম বদলানো যায়",
+  "যে অ্যাপে লিখছেন, কিবোর্ড সেই অ্যাপের রং নেয়",
+  "সেটিংসে কমা আর ডটের কি বেছে নেওয়া যায়",
+  "আপডেটে আপনার সেটিং আর কখনো বদলাবে না",
+  "ব্যবহারকারী গোনার জন্য দিনে একবার নামহীন 'খোলা হয়েছে' সংকেত যায়; আপনার লেখা কিছুই যায় না"
  ]
 }
