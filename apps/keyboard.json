@@ -1,29 +1,29 @@
 {
- "code": 57,
- "name": "3.6.27",
+ "code": 66,
+ "name": "3.8",
  "model": "Lumen",
- "apk": "keyboard-3.6.27.apk",
- "size": 8377139,
- "sha256": "4a67d7b8c4d58cde0c896bce7972d6004621852a05868a789b45143e0e49c1d3",
+ "apk": "keyboard-3.8.apk",
+ "size": 8446917,
+ "sha256": "1ede11a771456c9d49dfe51639ada4a415bb37d528daa0f962f1618ac529a31b",
  "min": 23,
  "en": [
-  "New name: WriteBoard",
-  "Letters are no longer lost in fast typing",
-  "From the third letter on, a tap on the edge of a key helps the letter that fits the word",
-  "Microphone opens at once, with Google's own sound",
-  "Banglish always writes Bangla; the first box is what you typed",
-  "A look and a background of its own for every app",
-  "Stickers and emoji search on the emoji page",
-  "Screenshots beside copied text; your settings stay as they are"
+  "Voice typing starts more reliably and keeps listening after a short pause",
+  "Avro typing: Settings > Languages > Banglish typing",
+  "Set the keyboard's height yourself: Height > My size",
+  "Long copied text can be pasted now",
+  "What you just copied stands above the keys until you start writing",
+  "Write 250×12 and the answer is offered above",
+  "No empty space left under the keys after a password box",
+  "New logo and simpler settings; your own settings stay as they are"
  ],
  "bn": [
-  "নতুন নাম: WriteBoard",
-  "তাড়াতাড়ি লিখলে আর অক্ষর হারায় না",
-  "তিন অক্ষরের পর বাটনের কিনারায় চাপ পড়লে শব্দের সাথে মেলে এমন অক্ষর আসে",
-  "মাইক সাথে সাথে খোলে, গুগলের নিজের শব্দে",
-  "বাংলিশে সব সময় বাংলা লেখা হয়; প্রথম ঘরে থাকে আপনি যা লিখেছেন",
-  "প্রতিটা অ্যাপের জন্য আলাদা রং আর ব্যাকগ্রাউন্ড",
-  "ইমোজির পাতায় স্টিকার আর ইমোজি খোঁজা",
-  "কপি করা লেখার পাশে স্ক্রিনশট; আপনার সেটিংস যেমন ছিল তেমনই থাকে"
+  "ভয়েসে লেখা আরও ভরসার সাথে শুরু হয়, একটু থেমে আবার বললেও শোনে",
+  "অভ্র: Settings > Languages > Banglish typing",
+  "কিবোর্ডের উচ্চতা নিজের মতো টেনে নিন: Height > My size",
+  "অনেক বড় লেখা কপি করেও এখন বসানো যায়",
+  "সদ্য কপি করা লেখা লিখতে শুরু না করা পর্যন্ত ওপরে থাকে",
+  "250×12 লিখলে ওপরে উত্তর দেখায়",
+  "পাসওয়ার্ডের ঘরের পরে নিচে আর ফাঁকা জায়গা থাকে না",
+  "নতুন লোগো আর গোছানো সেটিংস; আপনার সেটিং যেমন ছিল তেমনই থাকে"
  ]
 }
