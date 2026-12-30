@@ -1,29 +1,29 @@
 {
- "code": 66,
- "name": "3.8",
+ "code": 74,
+ "name": "3.9.5",
  "model": "Lumen",
- "apk": "keyboard-3.8.apk",
- "size": 8446917,
- "sha256": "1ede11a771456c9d49dfe51639ada4a415bb37d528daa0f962f1618ac529a31b",
+ "apk": "keyboard-3.9.5.apk",
+ "size": 7977692,
+ "sha256": "a46a1789fe64d10dacc05fb52045a8d294b7ed416149e6aa2828ef7ae36ba54f",
  "min": 23,
  "en": [
-  "Voice typing starts more reliably and keeps listening after a short pause",
-  "Avro typing: Settings > Languages > Banglish typing",
-  "Set the keyboard's height yourself: Height > My size",
-  "Long copied text can be pasted now",
-  "What you just copied stands above the keys until you start writing",
-  "Write 250×12 and the answer is offered above",
-  "No empty space left under the keys after a password box",
-  "New logo and simpler settings; your own settings stay as they are"
+  "Voice typing listens without stopping and with no beep; the mic lights up when it is truly listening",
+  "Emoji: favourites keep their places, recent ones in the second row, skin tones by long press, a bit bigger",
+  "Tapping the text box brings the letters back, in every app",
+  "Double space makes a full stop; nothing is learned in incognito boxes",
+  "Your own shortcuts: Settings > My words",
+  "Copied text with a link is shown and pasted whole",
+  "Faster translation; a new soft key sound that never gets too loud",
+  "Keyboard size is set to Medium once; your other settings stay as they are"
  ],
  "bn": [
-  "ভয়েসে লেখা আরও ভরসার সাথে শুরু হয়, একটু থেমে আবার বললেও শোনে",
-  "অভ্র: Settings > Languages > Banglish typing",
-  "কিবোর্ডের উচ্চতা নিজের মতো টেনে নিন: Height > My size",
-  "অনেক বড় লেখা কপি করেও এখন বসানো যায়",
-  "সদ্য কপি করা লেখা লিখতে শুরু না করা পর্যন্ত ওপরে থাকে",
-  "250×12 লিখলে ওপরে উত্তর দেখায়",
-  "পাসওয়ার্ডের ঘরের পরে নিচে আর ফাঁকা জায়গা থাকে না",
-  "নতুন লোগো আর গোছানো সেটিংস; আপনার সেটিং যেমন ছিল তেমনই থাকে"
+  "ভয়েসে লেখা না থেমে শোনে, কোনো বিপ নেই; সত্যি শোনার সময় মাইক জ্বলে ওঠে",
+  "ইমোজি: পছন্দেরগুলো নিজের জায়গায় থাকে, দ্বিতীয় সারিতে সাম্প্রতিক, চেপে ধরে গায়ের রং, একটু বড়",
+  "লেখার ঘরে ট্যাপ করলে অক্ষরের পাতা ফেরে, সব অ্যাপে",
+  "দুইবার স্পেসে দাঁড়ি; incognito ঘরে কিছু শেখে না",
+  "নিজের শর্টকাট: Settings > My words",
+  "লিঙ্কসহ কপি করা লেখা পুরোটাই দেখায় আর বসে",
+  "অনুবাদ আরো দ্রুত; নতুন নরম বোতামের শব্দ, কখনো বেশি জোরে হয় না",
+  "কিবোর্ডের মাপ একবার মাঝারি হয়; আপনার বাকি সেটিং যেমন ছিল তেমনই থাকে"
  ]
 }
